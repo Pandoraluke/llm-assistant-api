@@ -1,0 +1,39 @@
+@baseUrl = http://localhost:5080
+
+### Health check
+GET {{baseUrl}}/health
+
+### List the tools the model can use
+GET {{baseUrl}}/api/tools
+
+### Subnet question (uses calculate_subnet)
+POST {{baseUrl}}/api/chat
+Content-Type: application/json
+
+{
+  "message": "What is the usable host range of 192.168.10.0/26?"
+}
+
+### Site status question (uses get_site_status)
+POST {{baseUrl}}/api/chat
+Content-Type: application/json
+
+{
+  "message": "Is site ZG-014 working normally?"
+}
+
+### Time question (uses get_current_time)
+POST {{baseUrl}}/api/chat
+Content-Type: application/json
+
+{
+  "message": "What time is it in New York right now?"
+}
+
+### Validation error (empty message, expect 400)
+POST {{baseUrl}}/api/chat
+Content-Type: application/json
+
+{
+  "message": ""
+}

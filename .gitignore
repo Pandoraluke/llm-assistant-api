@@ -1,0 +1,19 @@
+# Build output
+bin/
+obj/
+publish/
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+# Test results
+TestResults/
+
+# Local secrets and settings
+.env
+*.env
+appsettings.*.local.json

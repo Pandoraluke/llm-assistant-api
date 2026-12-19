@@ -1,0 +1,11 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      # Ollama runs on your computer, outside the container.
+      - Llm__BaseUrl=http://host.docker.internal:11434/v1/
+      - Llm__Model=nemotron-3.5-bolt:e4b
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
