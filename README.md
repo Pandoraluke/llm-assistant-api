@@ -217,3 +217,5 @@ and the HTTP client with a fake HTTP handler that returns prepared JSON and erro
 ## Author
 
 Noa Nemaz, Software Developer student at Algebra Bernays University, Zagreb.
+
+
